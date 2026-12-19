@@ -1,0 +1,36 @@
+{
+ "neural_network": {
+  "exam": 1898,
+  "rates": [
+   0.7033719704952581,
+   0.6949420442571127,
+   0.7033719704952581
+  ],
+  "weights": 15238,
+  "tried": 8,
+  "hidden": 16,
+  "epochs": 6,
+  "ours": 0.71390937829294
+ },
+ "llm_alone": {
+  "asked": 240,
+  "answered": 240,
+  "right": 73,
+  "ours": 164,
+  "only_llm": 4,
+  "only_ours": 95
+ },
+ "llm_history": {
+  "asked": 240,
+  "answered": 164,
+  "right": 106,
+  "ours": 114,
+  "only_llm": 4,
+  "only_ours": 12
+ },
+ "llm": {
+  "model": "claude-haiku-5-5",
+  "asked_on": "2026-12-19",
+  "usd": 0.308
+ }
+}

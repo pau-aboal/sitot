@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brévane · Tournées</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f3;color:#133334;font:15px/1.45 system-ui}
+main{max-width:1320px;margin:auto;padding:24px 4vw}header,.row,.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #cbd9d5;padding-bottom:15px}a{color:#086257}h1{font-size:clamp(28px,4vw,44px);letter-spacing:-.05em;margin:20px 0}
+select,button{font:inherit;color:inherit;background:white;border:1px solid #c7d4d0;border-radius:10px;padding:10px 12px;cursor:pointer}
+button:hover,select:hover{border-color:#007d6c}button:focus-visible,select:focus-visible{outline:3px solid #fdaf69}
+label{flex:1;font-size:12px;font-weight:650;color:#496763}select{display:block;width:100%;margin-top:5px;font-size:15px;color:#133334}
+#mode{background:#123d3c;color:white}#summary{padding:16px 0;color:#41605f}
+.layout{display:grid;grid-template-columns: minmax(0,1.9fr) minmax(300px,1fr);background:white;border:1px solid #d5dfda;border-radius:18px;overflow:hidden}
+.map{position:relative;background:#e6eeea;min-height:500px}canvas{position:absolute;width:100%;height:100%;touch-action:none;cursor:grab}
+.tools{position:absolute;top:14px;left:14px;display:flex;gap:5px}.tools button{font-weight:bold;box-shadow:0 2px 6px #19372915}
+aside{padding:20px;max-height:640px;overflow:auto}#distance{font-size:24px;font-weight:700;letter-spacing:-.04em}
+#steps{display:grid;gap:7px;margin:12px 0}#steps button{display:flex;text-align:left;align-items:center;gap:12px;border-color:transparent;padding:10px}
+#steps button[aria-pressed=true]{background:#e2f5ee;border-color:#228574}
+b.pin{flex:none;border-radius:50%;background:#126e60;color:white;width:27px;height:27px;text-align:center;line-height:27px}
+b.pickup{background:#a14d0d}b.depot{background:#18324a}small{display:block;color:#546968;font-size:12px}#detail{overflow-wrap:anywhere;border-top:1px solid #dbe5e1;padding-top:12px}
+footer{color:#4d6662;font-size:13px;margin:14px 0}#nav{display:inline-block;margin-top:8px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.map{min-height:340px}label{flex:1 1 43%;min-width:0}aside{max-height:none}main{padding:16px}.top{align-items:flex-start}}
+#bench{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0}
+#bench button{text-align:left;padding:13px;min-width:0}#bench strong{font-size:clamp(18px,2vw,26px);display:block;letter-spacing:-.04em}
+#bench button[aria-pressed=true]{background:#123d3c;color:white}#bench button[aria-pressed=true] small{color:#cef1db}
+#prep{padding:10px 0;color:#76431d}#prep summary{cursor:pointer;font-weight:600}#prep button{display:block;text-align:left;width:100%;margin:4px 0}
+#prep button:hover{background:#e2f5ee}#note{margin-bottom:16px}
+@media(max-width:850px){#bench{grid-template-columns:repeat(2,1fr)}#bench button:last-child{grid-column:1/-1}}
+</style>
+<main><header><strong>Brévane / Exploitation</strong><a href="dispatch.html">Propositions de tournée ↗</a></header>
+<h1>Carte des tournées</h1>
+<strong>Paris + Lyon · semaine du 1 au 5 décembre</strong>
+<div id="bench" aria-label="Comparaison des scénarios"></div>
+<small id="note">190 créneaux conservés. Suivi = retour du premier technicien sur 88 dossiers identifiés. Les correspondances de spécialité ne garantissent pas la résolution.</small>
+<div class="row">
+<label>Agence<select id="site"><option value="PARIS">Paris</option><option value="LYON">Lyon</option></select></label>
+<label>Décembre 2026<select id="day"></select></label>
+<label>Planning<select id="mode"><option value="office">Original</option><option value="greedy">Premier calcul</option><option value="eco">Trajet court</option><option value="continuity">Suivi client</option><option value="proposal" selected>Équilibré</option></select></label>
+<label>Technicien<select id="tech"></select></label></div>
+<div id="summary" aria-live="polite"></div>
+<details id="prep"><summary></summary><small>Propositions pour les 43 visites en attente, une unité par intervention. Vérifier le stock et les transferts avant le départ. Sélectionnez une ligne pour voir la tournée.</small><div></div></details>
+<div class="layout"><div class="map"><canvas aria-label="Carte de la tournée. Tous les arrêts sont aussi disponibles dans la liste."></canvas>
+<div class="tools"><button id="plus" aria-label="Zoom avant">+</button><button id="minus" aria-label="Zoom arrière">−</button><button id="reset">Recentrer</button></div></div>
+<aside><div class="top"><strong id="distance"></strong><span id="visits"></span></div><div id="steps"></div><div id="detail"></div></aside></div>
+<footer>Trajets schématiques, distances estimées à vol d’oiseau × 1,3. Ni GPS ni trafic. Retraits à confirmer. Les techniciens affectés peuvent changer entre les plannings.
+<br>Sources : interventions_planifiees.csv · clients.csv · <a href="https://geo.api.gouv.fr/decoupage-administratif/communes">contours communaux simplifiés, API Découpage administratif</a>.</footer></main>
+<script>
+const data=/*DATA*/;
+const $=id=>document.getElementById(id), canvas=document.querySelector('canvas'), ctx=canvas.getContext('2d')
+const site=$('site'), day=$('day'), mode=$('mode'), tech=$('tech')
+const fmt=n=>n==null?'—':n.toLocaleString('fr-FR',{maximumFractionDigits:1})+' km'
+const visits=r=>r.stops.filter(s=>s.kind==='visit').length
+const pickups=r=>r.stops.filter(s=>s.kind==='pickup').length
+const supplyName={van:'En véhicule',load:'À charger au dépôt',pickup:'Retrait en tournée',handoff:'Transfert au départ',transfer:'Transfert inter-agences à valider',missing:'Approvisionnement à vérifier'}
+const preparation=r=>r.stops.filter(s=>['load','handoff'].includes(s.supply?.method)).length
+function benchmark(){
+ const buttons=Array.from(mode.options).map(opt=>{
+  const plans=data[opt.value], button=document.createElement('button')
+  const jobs=plans.flatMap(r=>r.stops.filter(s=>s.kind==='visit').map(s=>({...s,tech:r.tech})))
+  const same=jobs.filter(s=>s.origin===s.tech).length, known=jobs.filter(s=>s.origin).length
+  const dist=document.createElement('strong'), info=document.createElement('small')
+  dist.textContent=fmt(plans.reduce((sum,r)=>sum+r.km,0))
+  info.textContent='Suivi '+same+'/'+known+' · Spécialité '+jobs.filter(s=>s.specialty).length+'/'+jobs.length
+  button.append(opt.text,dist,info);button.setAttribute('aria-pressed',mode.value===opt.value)
+  button.onclick=()=>{mode.value=opt.value;setTech()}
+  return button
+ })
+ $('bench').replaceChildren(...buttons)
+}
+function supplies(){
+ const lines=data[mode.value].flatMap(r=>r.stops.filter(s=>s.supply).map(s=>({r,s})))
+ const prep=$('prep');prep.hidden=!lines.length
+ const remote=lines.filter(x=>x.s.supply.method==="transfer").length
+ const missing=lines.filter(x=>x.s.supply.method==='missing').length
+ prep.querySelector('summary').textContent='Stock des 43 visites : '+(lines.length-missing-remote)+' sources locales / '+remote+' transferts possibles / '+missing+' à rechercher'
+ const buttons=lines.sort((a,b)=>a.r.day.localeCompare(b.r.day)).map(({r,s})=>{
+  const b=document.createElement('button'), supply=s.supply
+  b.textContent=r.day.slice(-2)+'/12 · '+r.site+' · '+r.name+' · '+supply.ref+' · '+supplyName[supply.method]+(['handoff','transfer'].includes(supply.method)?' '+supply.owner:'')+' · '+s.ref
+  b.onclick=()=>{site.value=r.site;setDays();day.value=r.day;setTech();tech.value=r.tech;showRoute();select(r.stops.indexOf(s));prep.open=false;canvas.scrollIntoView({block:'center'})}
+  return b
+ })
+ prep.querySelector('div').replaceChildren(...buttons)
+}
+const routes=m=>data[m].filter(r=>r.site===site.value && r.day===day.value)
+const total=m=>routes(m).reduce((a,r)=>a+r.km,0)
+let active,focus=0,zoom=1,dx=0,dy=0,points=[],drag
+function setDays(){
+ const days=[...new Set(data.proposal.filter(r=>r.site===site.value).map(r=>r.day))].sort()
+ day.replaceChildren(...days.map(d=>new Option(new Date(d+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric'}),d)))
+ day.value=days.find(d=>data.proposal.some(r=>r.site===site.value&&r.day===d&&(pickups(r)||preparation(r))))||days[0]
+ setTech()
+}
+function setTech(){
+ benchmark();supplies()
+ const last=tech.value
+ const choices=routes(mode.value).sort((a,b)=>preparation(b)-preparation(a)||pickups(b)-pickups(a)||visits(b)-visits(a)||a.name.localeCompare(b.name))
+ tech.replaceChildren(...choices.map(r=>new Option(r.name,r.tech)))
+ if(choices.some(r=>r.tech===last))tech.value=last
+ $('summary').textContent='Agence · '+choices.reduce((a,r)=>a+visits(r),0)+' visites sur la journée    |    Original : '+fmt(total('office'))+'    →    '+mode.selectedOptions[0].text+' : '+fmt(total(mode.value))
+ showRoute()
+}
+function pin(i){return active.stops[i].kind==='depot'?'D':String(i)}
+function showRoute(){
+ active=routes(mode.value).find(r=>r.tech===tech.value)
+ $('distance').textContent=fmt(active.km)
+ $('visits').textContent=visits(active)+' visite'+(visits(active)>1?'s':'')+' / '+preparation(active)+' à charger / '+pickups(active)+' retrait'+(pickups(active)>1?'s':'')
+ $('steps').replaceChildren(...active.stops.map((s,i)=>{
+  const button=document.createElement('button'), badge=document.createElement('b'), label=document.createElement('span'), info=document.createElement('small')
+  badge.className='pin '+s.kind;badge.textContent=pin(i)
+  label.textContent=s.label;info.textContent=[s.slot,s.priority,fmt(s.km)].filter(Boolean).join(' · ')
+  if(s.supply)info.textContent+=' · '+supplyName[s.supply.method]+' · '+s.supply.ref
+  if(s.origin===active.tech)info.textContent+=' · Même technicien'
+  label.append(info);button.append(badge,label);button.onclick=()=>select(i)
+  return button
+ }))
+ zoom=1;dx=dy=0;select(1)
+}
+function select(i){
+ focus=i
+ Array.from($('steps').children).forEach((b,j)=>b.setAttribute('aria-pressed',j===i))
+ const s=active.stops[i], detail=$('detail')
+ const precision={street:'rue',city:'commune',postcode:'code postal'}
+ detail.textContent=s.source+' · '+s.ref+' · précision : '+(precision[s.precision]||'inconnue')
+ if(s.supply)detail.append(' · '+supplyName[s.supply.method]+' · '+s.supply.ref+' · '+(s.supply.owner||'Aucune source locale confirmée'))
+ if(s.kind==='pickup')detail.append(' · Stock et retrait à confirmer.')
+ if(s.status==='en_attente_piece')detail.append(' · En attente de pièce.')
+ if(s.point && s.kind==='visit'){
+  const link=document.createElement('a');link.id='nav';link.textContent='Ouvrir le point estimé dans Maps ↗'
+  link.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(s.point.join(','))
+  link.target='_blank';link.rel='noopener noreferrer';detail.append(document.createElement('br'),link)
+ }
+ draw()
+}
+function draw(){
+ if(!active)return
+ const w=canvas.clientWidth,h=canvas.clientHeight,ratio=devicePixelRatio||1
+ canvas.width=w*ratio;canvas.height=h*ratio;ctx.scale(ratio,ratio)
+ const coords=active.stops.map(s=>s.point).filter(Boolean)
+ const xs=coords.map(p=>p[1]),ys=coords.map(p=>p[0])
+ const cx=(Math.min(...xs)+Math.max(...xs))/2,cy=(Math.min(...ys)+Math.max(...ys))/2,cos=Math.cos(cy*Math.PI/180)
+ const k=zoom*Math.min((w-88)/Math.max(.02,(Math.max(...xs)-Math.min(...xs))*cos),(h-140)/Math.max(.02,Math.max(...ys)-Math.min(...ys)))
+ const xy=([x,y])=>[w/2+dx+(x-cx)*cos*k,h/2+18+dy+(cy-y)*k]
+ ctx.textAlign='center';ctx.textBaseline='middle';ctx.font='12px system-ui'
+ const labels=[]
+ for(const [name,pop,ring] of data.areas){
+  const poly=ring.map(xy)
+  if(!poly.some(([x,y])=>x>-w&&x<2*w&&y>-h&&y<2*h))continue
+  ctx.beginPath();poly.forEach(([x,y])=>ctx.lineTo(x,y));ctx.closePath()
+  ctx.fillStyle=pop>100000?'#d9e8e4':'#edf2ed';ctx.fill();ctx.strokeStyle='#c7d7d1';ctx.lineWidth=1;ctx.stroke()
+  const x=poly.reduce((a,p)=>a+p[0],0)/poly.length,y=poly.reduce((a,p)=>a+p[1],0)/poly.length
+  if(x>30&&x<w-30&&y>20&&y<h-20&&!labels.some(l=>Math.abs(x-l.x)<118&&Math.abs(y-l.y)<33))labels.push({x,y,name})
+ }
+ ctx.fillStyle='#56716e';labels.forEach(l=>ctx.fillText(l.name,l.x,l.y))
+ points=active.stops.map(s=>s.point&&xy([s.point[1],s.point[0]]))
+ ctx.lineJoin='round';ctx.lineCap='round'
+ for(let i=1;i<points.length;i++){
+  const a=points[i-1],b=points[i];if(!a||!b)continue
+  ctx.beginPath();ctx.moveTo(...a);ctx.lineTo(...b)
+  ctx.strokeStyle='#ffffff';ctx.lineWidth=7;ctx.stroke()
+  ctx.strokeStyle=i===focus?'#d26b25':'#16796c';ctx.lineWidth=3.5;ctx.stroke()
+ }
+ const order=points.map((_,i)=>i).filter(i=>i!==focus).concat(focus)
+ for(const i of order){
+  const p=points[i];if(!p)continue
+  ctx.beginPath();ctx.arc(...p,i===focus?17:13,0,Math.PI*2)
+  ctx.fillStyle=i===focus?'#bc510e':active.stops[i].kind==='depot'?'#18324a':'#10685c'
+  ctx.fill();ctx.strokeStyle='white';ctx.lineWidth=3;ctx.stroke()
+  ctx.fillStyle='white';ctx.font='bold 13px system-ui';ctx.fillText(pin(i),...p)
+ }
+ const scale=[.1,.2,.5,1,2,5,10,20,50].filter(n=>n*k/111<90).pop()
+ if(scale){ctx.fillStyle='#193e40';ctx.fillRect(15,h-16,scale*k/111,3);ctx.textAlign='left';ctx.fillText(fmt(scale),15,h-29)}
+}
+canvas.onpointerdown=e=>{drag=[e.clientX,e.clientY,dx,dy];canvas.setPointerCapture(e.pointerId)}
+canvas.onpointermove=e=>{if(drag){dx=drag[2]+e.clientX-drag[0];dy=drag[3]+e.clientY-drag[1];draw()}}
+canvas.onpointerup=e=>{
+ if(drag&&Math.hypot(e.clientX-drag[0],e.clientY-drag[1])<5){
+  const hits=points.map((p,i)=>p&&Math.hypot(e.offsetX-p[0],e.offsetY-p[1])<20?i:-1).filter(i=>i>=0)
+  if(hits.length)select(hits[(hits.indexOf(focus)+1)%hits.length])
+ }
+ drag=null
+}
+canvas.onpointercancel=()=>drag=null
+$('plus').onclick=()=>{zoom=Math.min(8,zoom*1.35);draw()}
+$('minus').onclick=()=>{zoom=Math.max(.5,zoom/1.35);draw()}
+$('reset').onclick=()=>{zoom=1;dx=dy=0;draw()}
+site.onchange=setDays;day.onchange=mode.onchange=setTech;tech.onchange=showRoute
+new ResizeObserver(draw).observe(canvas)
+setDays()
+</script></html>

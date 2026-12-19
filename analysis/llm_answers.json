@@ -1,0 +1,3645 @@
+{
+"model": "claude-haiku-5-5",
+"asked_on": "2026-12-19",
+"usd": 0.308,
+"alone": [
+[
+"INT-IDF-2026-16792",
+"la vitrine pâtisserie ne refroidit plus du tout",
+[
+"COMP-KAL-100",
+"COMP-KAL-107",
+"COMP-KAL-114"
+]
+],
+[
+"INT-IDF-2026-16797",
+"le lave-vaisselle : l'eau reste au fond",
+[
+"POMPE-THE-100",
+"POMPE-THE-107",
+"POMPE-THE-114"
+]
+],
+[
+"INT-IDF-2026-16846",
+"glaçons creux / petits sur la machine à glaçons",
+[
+"ELECV-KAL-100",
+"REGUL-KAL-100",
+"DETEN-KAL-100"
+]
+],
+[
+"INT-IDF-2026-16934",
+"la machine a glace ne fait plus de glace",
+[
+"COMP-GLA-100",
+"REGUL-GLA-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-16965",
+"le groupe sur le toit claque au démarrage",
+[
+"CONTA-UNI-100",
+"CONDO-UNI-100",
+"COMP-INO-100"
+]
+],
+[
+"INT-IDF-2026-16985",
+"le groupe sur le toit givre de partout, on a dégivré à la main 2 fois",
+[
+"REGUL-FRI-121",
+"VCOND-FRI-121",
+"SONDE-UNI-121"
+]
+],
+[
+"INT-IDF-2026-16988",
+"la hotte fuit",
+[
+"ELECV-VUL-114",
+"POMPE-VUL-114",
+"BRAS-VUL-114"
+]
+],
+[
+"INT-IDF-2026-16995",
+"la machine a glace ne produit plus rien",
+[
+"ELECV-FRI-121",
+"REGUL-FRI-121",
+"COMP-FRI-121"
+]
+],
+[
+"INT-IDF-2026-16999",
+"LA TEMPERATURE MONTE DANS LA SALADETTE",
+[
+"REGUL-POL-114",
+"COMP-POL-114",
+"SONDE-UNI-114"
+]
+],
+[
+"INT-IDF-2026-17010",
+"glaçons creux / petits sur la machine à glaçons",
+[
+"ELECV-FRI-100",
+"REGUL-FRI-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17015",
+"joint de porte arrache sur le groupe froid",
+[
+"JOINT-UNI-100",
+"JOINT-UNI-107",
+"JOINT-UNI-114"
+]
+],
+[
+"INT-IDF-2026-17023",
+"l'evaporateur de le frigo est en bloc de glace",
+[
+"RESIS-INO-114",
+"VEVAP-INO-114",
+"REGUL-INO-114"
+]
+],
+[
+"INT-IDF-2026-17027",
+"la vitrine réfrigérée est à 12° depuis ce matin !!",
+[
+"COMP-FRI-100",
+"VCOND-FRI-100",
+"VEVAP-FRI-100"
+]
+],
+[
+"INT-IDF-2026-17042",
+"l'armoire froide fait un bruit bizarre",
+[
+"VEVAP-GLA-100",
+"COMP-GLA-100",
+"VCOND-GLA-100"
+]
+],
+[
+"INT-IDF-2026-17055",
+"la cellule de refroidissement ne s'allume plus, disjoncte",
+[
+"COMP-KAL-100",
+"CONDO-UNI-100",
+"CONTA-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17077",
+"plus de froid dans l'armoire froide, on a de la marchandise dedans",
+[
+"COMP-INO-107",
+"COMP-INO-114",
+"COMP-INO-100"
+]
+],
+[
+"INT-IDF-2026-19232",
+"jointd e porte arraché sur le groupe sur le toit",
+[
+"JOINT-UNI-100",
+"JOINT-UNI-107",
+"JOINT-UNI-114"
+]
+],
+[
+"INT-IDF-2026-17108",
+"LE GROUPE FROID : LA PORTE NE TIENT LPUS",
+[
+"JOINT-UNI-100",
+"CHARN-UNI-100",
+"JOINT-UNI-107"
+]
+],
+[
+"INT-IDF-2026-19264",
+"la vitrine est a 12° depuis ce matin !!",
+[
+"COMP-GLA-114",
+"VEVAP-GLA-114",
+"REGUL-GLA-114"
+]
+],
+[
+"INT-IDF-2026-17114",
+"glace sur le ventilo de la vitrine réfrigérée",
+[
+"RESIS-FRI-100",
+"SONDE-UNI-100",
+"VEVAP-FRI-100"
+]
+],
+[
+"INT-IDF-2026-17119",
+"le la CF positive ne descend plus en dessous de 9 degrés",
+[
+"SONDE-UNI-100",
+"REGUL-FRI-100",
+"THERM-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17121",
+"LE FOUR LAVE MAL, VERRES SALES",
+[
+"BRAS-VUL-100",
+"ELECV-VUL-100",
+"POMPE-VUL-100"
+]
+],
+[
+"INT-IDF-2026-19105",
+"la hotte fuit",
+[
+"FLUID-UNI-100",
+"FILTR-UNI-100",
+"POMPE-THE-100"
+]
+],
+[
+"INT-IDF-2026-17131",
+"la CF positive ne démarre plus",
+[
+"COMP-FRI-100",
+"CONDO-UNI-100",
+"REGUL-FRI-100"
+]
+],
+[
+"INT-IDF-2026-17136",
+"le lave vaisselle a capot ne chauffe plus",
+[
+"SURCH-VUL-100",
+"SURCH-VUL-107",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-19269",
+"flaque devant la vitrine tous les matins",
+[
+"POMPE-INO-100",
+"RESIS-INO-100",
+"JOINT-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17144",
+"le lave-vaisselle n'atteint plus la température, on est en plein service",
+[
+"SURCH-INO-100",
+"SONDE-UNI-100",
+"REGUL-INO-100"
+]
+],
+[
+"INT-IDF-2026-17146",
+"la chambre froide est à 12° depuis ce matin !!",
+[
+"COMP-KAL-121",
+"VEVAP-KAL-121",
+"FLUID-UNI-121"
+]
+],
+[
+"INT-IDF-2026-17162",
+"plus de glaçons !! on a un événement ce soir",
+[
+"ELECV-KAL-100",
+"COMP-KAL-100",
+"REGUL-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17164",
+"bruit tres fort surl e lave vaisselle a capot",
+[
+"MOTEX-KAL-100",
+"POMPE-KAL-100",
+"BRAS-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17166",
+"GLAÇONS CREUX / PETITS SUR LA MACHINE À GLAÇONS",
+[
+"SONDE-UNI-100",
+"REGUL-INO-100",
+"ELECV-INO-100"
+]
+],
+[
+"INT-IDF-2026-17174",
+"le lave-vaisselle n'atteint plus la temperature, on est en plein service",
+[
+"SURCH-VUL-100",
+"SONDE-UNI-100",
+"REGUL-VUL-100"
+]
+],
+[
+"INT-IDF-2026-17183",
+"la plonge fuit",
+[
+"ELECV-THE-114",
+"POMPE-THE-107",
+"JOINT-UNI-121"
+]
+],
+[
+"INT-IDF-2026-17189",
+"la CF positive chauffe, la marchandise va partir",
+[
+"COMP-POL-114",
+"REGUL-POL-114",
+"VEVAP-POL-114"
+]
+],
+[
+"INT-IDF-2026-17191",
+"glaçons creux / petits sur la machine à glaçons",
+[
+"ELECV-GLA-100",
+"SONDE-UNI-100",
+"REGUL-GLA-100"
+]
+],
+[
+"INT-IDF-2026-17193",
+"la plonge fuit",
+[
+"ELECV-KAL-100",
+"JOINT-UNI-100",
+"POMPE-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17200",
+"flaque devant le tour réfrigéré tous les matins",
+[
+"POMPE-KAL-100",
+"ELECV-KAL-100",
+"RESIS-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17215",
+"flaque devant la cellule de refroidissement tous les matins",
+[
+"POMPE-INO-100",
+"JOINT-UNI-100",
+"RESIS-INO-100"
+]
+],
+[
+"INT-IDF-2026-17218",
+"bruit de ferraille sur la chambre froide +",
+[
+"VEVAP-FRI-107",
+"COMP-FRI-107",
+"VCOND-FRI-107"
+]
+],
+[
+"INT-IDF-2026-17221",
+"glaçons creux / petits sur la machine a glace",
+[
+"ELECV-POL-100",
+"SONDE-UNI-100",
+"DETEN-POL-100"
+]
+],
+[
+"INT-IDF-2026-17229",
+"l'armoire froide givre de partout, on a dégivré à la main 2 fois",
+[
+"RESIS-INO-114",
+"REGUL-INO-114",
+"SONDE-UNI-114"
+]
+],
+[
+"INT-IDF-2026-17233",
+"plus de glaçons !! on a un événement ce soir",
+[
+"ELECV-INO-100",
+"ELECV-INO-107",
+"ELECV-INO-114"
+]
+],
+[
+"INT-IDF-2026-17236",
+"FLAQUE DEVANT LA PLONGE TOUS LES MATINS",
+[
+"ELECV-KAL-100",
+"POMPE-KAL-100",
+"JOINT-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17238",
+"alarme qui sonne sur la cellule",
+[
+"REGUL-POL-100",
+"SONDE-UNI-100",
+"VEVAP-POL-100"
+]
+],
+[
+"INT-IDF-2026-19166",
+"l'évaporateur de la vitrine réfrigérée est en bloc de glace",
+[
+"RESIS-GLA-114",
+"VEVAP-GLA-114",
+"REGUL-GLA-114"
+]
+],
+[
+"INT-IDF-2026-17241",
+"le four mixte : l'eau reste au fond",
+[
+"POMPE-KAL-100",
+"POMPE-KAL-107",
+"POMPE-KAL-114"
+]
+],
+[
+"INT-IDF-2026-17249",
+"plus rien sur l'armoire positive, écran éteint",
+[
+"REGUL-INO-100",
+"REGUL-INO-107",
+"CONTA-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17251",
+"FLAQUE DEVANT LES FEUX TOUS LES MATINS",
+[
+"POMPE-THE-100",
+"ELECV-THE-100",
+"BRAS-THE-100"
+]
+],
+[
+"INT-IDF-2026-17260",
+"la chambre froide négative ne démarre plus",
+[
+"COMP-GLA-100",
+"CONDO-UNI-100",
+"CONTA-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17282",
+"le lave-vaisselle : l'eau reste au fond",
+[
+"POMPE-THE-100",
+"POMPE-THE-107",
+"POMPE-THE-114"
+]
+],
+[
+"INT-IDF-2026-17296",
+"la saladette affiche HI depuis cette nuit",
+[
+"SONDE-UNI-100",
+"REGUL-KAL-100",
+"COMP-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17303",
+"la chambre froide négative givre de partout, on a dégivré à la main 2 fois",
+[
+"RESIS-POL-100",
+"REGUL-POL-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17305",
+"PLUS RIEN SUR LA CELLULE DE REFROIDISSEMENT, ÉCRAN ÉTEINT",
+[
+"REGUL-GLA-100",
+"REGUL-GLA-107",
+"REGUL-GLA-114"
+]
+],
+[
+"INT-IDF-2026-17309",
+"la machine a glace fait de l'eau au lieu de glaçons",
+[
+"REGUL-GLA-100",
+"SONDE-UNI-100",
+"COMP-GLA-100"
+]
+],
+[
+"INT-IDF-2026-17311",
+"le tour réfrigéré ne refrodiit plus du tout",
+[
+"COMP-GLA-114",
+"REGUL-GLA-114",
+"FLUID-UNI-114"
+]
+],
+[
+"INT-IDF-2026-17314",
+"la vitrine : la porte ne tient plus",
+[
+"CHARN-UNI-100",
+"JOINT-UNI-100",
+"CHARN-UNI-107"
+]
+],
+[
+"INT-IDF-2026-17316",
+"alarme qui sonne sur la CF neg",
+[
+"REGUL-POL-100",
+"SONDE-UNI-100",
+"VEVAP-POL-100"
+]
+],
+[
+"INT-IDF-2026-17328",
+"la plonge : l'eau reste au fond",
+[
+"POMPE-INO-100",
+"POMPE-INO-107",
+"POMPE-INO-114"
+]
+],
+[
+"INT-IDF-2026-17344",
+"LA MACHINE A GLACE NE FAIT PLUS DE GLACE",
+[
+"ELECV-FRI-100",
+"COMP-FRI-100",
+"POMPE-FRI-100"
+]
+],
+[
+"INT-IDF-2026-18954",
+"glaçons creux / petits sur la machine à glaçons",
+[
+"DETEN-KAL-100",
+"FLUID-UNI-100",
+"BRAS-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17348",
+"la CF neg est a 7-8 au lieu de 3",
+[
+"SONDE-UNI-100",
+"REGUL-KAL-100",
+"COMP-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17360",
+"la vitrine : la porte ne tient plus",
+[
+"JOINT-UNI-100",
+"CHARN-UNI-100",
+"JOINT-UNI-107"
+]
+],
+[
+"INT-IDF-2026-17364",
+"la machine a glace fait de l'eau au lieu de glaçons",
+[
+"REGUL-GLA-100",
+"SONDE-UNI-100",
+"COMP-GLA-100"
+]
+],
+[
+"INT-IDF-2026-17377",
+"l'armoire froide ne s'allume plus, disjoncte",
+[
+"COMP-KAL-100",
+"CONDO-UNI-100",
+"CONTA-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17383",
+"le lave vaisselle à capot ne démarre plus",
+[
+"REGUL-INO-100",
+"CONTA-UNI-100",
+"THERM-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17390",
+"fuite d'eau sous le four",
+[
+"POMPE-THE-100",
+"ELECV-THE-100",
+"BRAS-THE-100"
+]
+],
+[
+"INT-IDF-2026-17393",
+"plus rien sur la vitrine réfrigérée, écran éteint",
+[
+"REGUL-KAL-100",
+"REGUL-KAL-107",
+"REGUL-KAL-114"
+]
+],
+[
+"INT-IDF-2026-17398",
+"le congélateur (chambre) est à 12° depuis ce matin !!",
+[
+"COMP-FRI-114",
+"REGUL-FRI-114",
+"SONDE-UNI-114"
+]
+],
+[
+"INT-IDF-2026-18694",
+"la CF positive ne s'allume plus, disjoncte",
+[
+"COMP-KAL-100",
+"CONDO-UNI-100",
+"CONTA-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17410",
+"le frigo fait un bruit bizarre",
+[
+"COMP-GLA-114",
+"VEVAP-GLA-114",
+"VCOND-GLA-114"
+]
+],
+[
+"INT-IDF-2026-19218",
+"plus rien sur la cellule de refroidissement, ecran eteint",
+[
+"REGUL-GLA-100",
+"CONTA-UNI-100",
+"REGUL-GLA-107"
+]
+],
+[
+"INT-IDF-2026-19218",
+"plus rien sur la cellule de refroidissement, ecran eteint",
+[
+"REGUL-GLA-100",
+"REGUL-GLA-107",
+"CONTA-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17434",
+"le lave-vaisselle ne chauffe plus",
+[
+"SURCH-VUL-100",
+"SONDE-UNI-100",
+"REGUL-VUL-100"
+]
+],
+[
+"INT-IDF-2026-17437",
+"l'extraction : l'eau reste au fond",
+[
+"POMPE-VUL-100",
+"POMPE-VUL-107",
+"POMPE-VUL-114"
+]
+],
+[
+"INT-IDF-2026-17442",
+"LE FOUR MIXTE VIBRE ÉNORMÉMENT",
+[
+"MOTEX-VUL-100",
+"VEVAP-VUL-100",
+"COMP-VUL-100"
+]
+],
+[
+"INT-IDF-2026-17446",
+"le lave vaisselle a capot reste froid",
+[
+"SURCH-KAL-100",
+"SURCH-KAL-107",
+"THERM-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17451",
+"le lave vaisselle à capot vibre énormément",
+[
+"MOTEX-VUL-100",
+"POMPE-VUL-100",
+"BRAS-VUL-100"
+]
+],
+[
+"INT-IDF-2026-17454",
+"la cellule de refroidissement ne demarre plus",
+[
+"REGUL-POL-114",
+"COMP-POL-114",
+"CONTA-UNI-114"
+]
+],
+[
+"INT-IDF-2026-17466",
+"le lave-vaisselle lave mal, verres sales",
+[
+"BRAS-VUL-100",
+"SURCH-VUL-100",
+"POMPE-VUL-100"
+]
+],
+[
+"INT-IDF-2026-17484",
+"glaçons creux / petits sur la machine à glaçons",
+[
+"ELECV-POL-100",
+"REGUL-POL-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17486",
+"la machine a glace fait de l'eau au lieu de glaçons",
+[
+"REGUL-KAL-100",
+"SONDE-UNI-100",
+"COMP-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17491",
+"la plonge reste froid",
+[
+"SURCH-INO-100",
+"THERM-UNI-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17495",
+"plus rien sur le frigo, ecran eteint",
+[
+"REGUL-POL-114",
+"REGUL-POL-107",
+"CONTA-UNI-114"
+]
+],
+[
+"INT-IDF-2026-17497",
+"alarme qui sonne sur l aCF neg",
+[
+"SONDE-UNI-114",
+"REGUL-GLA-114",
+"COMP-GLA-114"
+]
+],
+[
+"INT-IDF-2026-17511",
+"le groupe froid ne démarre plus",
+[
+"CONDO-UNI-114",
+"COMP-POL-114",
+"CONTA-UNI-114"
+]
+],
+[
+"INT-IDF-2026-17517",
+"urgence la CF positive plus de froid",
+[
+"COMP-POL-107",
+"VEVAP-POL-107",
+"DETEN-POL-107"
+]
+],
+[
+"INT-IDF-2026-17521",
+"le groupe froid ne démarre plus",
+[
+"COMP-POL-100",
+"CONDO-UNI-100",
+"CONTA-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17527",
+"la vitrine pâtisserie : la porte ne tient plus",
+[
+"JOINT-UNI-100",
+"CHARN-UNI-100",
+"JOINT-UNI-107"
+]
+],
+[
+"INT-IDF-2026-17534",
+"le ventilateur de la chambre froide grince",
+[
+"VEVAP-POL-107",
+"VEVAP-POL-114",
+"VEVAP-POL-100"
+]
+],
+[
+"INT-IDF-2026-17546",
+"le lave-vaisselle ne démarre plus",
+[
+"REGUL-KAL-100",
+"CONTA-UNI-100",
+"THERM-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17556",
+"flaque devant la chamber froide tous les matins",
+[
+"JOINT-UNI-100",
+"POMPE-POL-100",
+"RESIS-POL-100"
+]
+],
+[
+"INT-IDF-2026-17573",
+"joint de porte arraché sur l'armoire froide",
+[
+"JOINT-UNI-100",
+"JOINT-UNI-107",
+"JOINT-UNI-114"
+]
+],
+[
+"INT-IDF-2026-17576",
+"le four ne vidange plus",
+[
+"POMPE-VUL-100",
+"POMPE-VUL-107",
+"ELECV-VUL-100"
+]
+],
+[
+"INT-IDF-2026-17580",
+"la plonge n'atteint plus la température, on est en plein service",
+[
+"SURCH-VUL-100",
+"SONDE-UNI-100",
+"REGUL-VUL-100"
+]
+],
+[
+"INT-IDF-2026-17588",
+"bruit très fort sur le lave vaisselle à capot",
+[
+"POMPE-VUL-100",
+"BRAS-VUL-100",
+"MOTEX-VUL-100"
+]
+],
+[
+"INT-IDF-2026-17590",
+"l'armoire positive ne refroidit plus du tout",
+[
+"COMP-FRI-114",
+"FLUID-UNI-114",
+"DETEN-FRI-114"
+]
+],
+[
+"INT-IDF-2026-17597",
+"LA CF POSITIVE : LA PORTE NE TIENT PLUS",
+[
+"JOINT-UNI-121",
+"CHARN-UNI-121",
+"CHARN-UNI-114"
+]
+],
+[
+"INT-IDF-2026-17601",
+"le l'armoire froide ne descend plus en dessous de 9 degrés",
+[
+"COMP-POL-100",
+"REGUL-POL-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17610",
+"la machine à glaçons fait de l'eau au lieu de glaçons",
+[
+"REGUL-GLA-100",
+"SONDE-UNI-100",
+"COMP-GLA-100"
+]
+],
+[
+"INT-IDF-2026-17617",
+"la chambre froide + est à 12° depuis ce matin !!",
+[
+"COMP-POL-107",
+"REGUL-POL-107",
+"SONDE-UNI-107"
+]
+],
+[
+"INT-IDF-2026-17619",
+"LA MACHINE À GLAÇONS NE FAIT PLUS DE GLACE",
+[
+"ELECV-KAL-100",
+"REGUL-KAL-100",
+"COMP-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17624",
+"PLUS RIEN SUR LA CF NEG, ÉCRAN ÉTEINT",
+[
+"REGUL-FRI-100",
+"CONTA-UNI-100",
+"THERM-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17634",
+"le frigo : la porte ne tient plus",
+[
+"JOINT-UNI-121",
+"CHARN-UNI-121",
+"JOINT-UNI-128"
+]
+],
+[
+"INT-IDF-2026-17645",
+"LA MACHINE A GLACE NE PRODUIT PLUS RIEN",
+[
+"COMP-INO-100",
+"REGUL-INO-100",
+"ELECV-INO-100"
+]
+],
+[
+"INT-IDF-2026-17664",
+"PLUS RIEN SUR LE LAVE VAISSELLE À CAPOT, ÉCRAN ÉTEINT",
+[
+"REGUL-VUL-100",
+"CONTA-UNI-100",
+"THERM-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17688",
+"la CF positive fait un bruit bizarre",
+[
+"COMP-POL-114",
+"VEVAP-POL-114",
+"VCOND-POL-114"
+]
+],
+[
+"INT-IDF-2026-17691",
+"le tour refrigere ne demarre plus",
+[
+"CONDO-UNI-100",
+"COMP-KAL-100",
+"REGUL-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17700",
+"alarme qui sonne sur le congélateur (chambre)",
+[
+"SONDE-UNI-100",
+"REGUL-KAL-100",
+"THERM-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17705",
+"la cellule de refroidissement ne démarre plus",
+[
+"REGUL-POL-100",
+"CONTA-UNI-100",
+"COMP-POL-100"
+]
+],
+[
+"INT-IDF-2026-17742",
+"flaque devant la hotte tous les matins",
+[
+"POMPE-INO-100",
+"ELECV-INO-100",
+"BRAS-INO-100"
+]
+],
+[
+"INT-IDF-2026-17745",
+"la machine a glaçons fait de l'eau au lieu de glaçons",
+[
+"ELECV-KAL-100",
+"REGUL-KAL-100",
+"POMPE-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17747",
+"GLAÇONS CREUX / PETITS SUR LA MACHINE À GLAÇONS",
+[
+"ELECV-GLA-100",
+"VEVAP-GLA-100",
+"DETEN-GLA-100"
+]
+],
+[
+"INT-IDF-2026-17749",
+"machine a glacon en panne",
+[
+"ELECV-POL-100",
+"COMP-POL-100",
+"REGUL-POL-100"
+]
+],
+[
+"INT-IDF-2026-17752",
+"glaçons creux / petits sur la machine à glaçons",
+[
+"SONDE-UNI-100",
+"REGUL-GLA-100",
+"DETEN-GLA-100"
+]
+],
+[
+"INT-IDF-2026-17754",
+"alarme qui sonen sur la saladette",
+[
+"REGUL-GLA-100",
+"SONDE-UNI-100",
+"THERM-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17762",
+"plus rien sur la cellule de refroidissement, écran éteint",
+[
+"REGUL-KAL-100",
+"REGUL-KAL-107",
+"CONTA-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17765",
+"plus de glaçons !! on a un événement ce soir",
+[
+"ELECV-FRI-100",
+"COMP-FRI-100",
+"REGUL-FRI-100"
+]
+],
+[
+"INT-IDF-2026-17791",
+"le four ne chauffe plus",
+[
+"GENVA-VUL-100",
+"REGUL-VUL-100",
+"THERM-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17797",
+"fuite d'eau sous la table froide",
+[
+"POMPE-INO-100",
+"ELECV-INO-100",
+"POMPE-INO-107"
+]
+],
+[
+"INT-IDF-2026-19185",
+"la saladette est à 7-8 au lieu de 3",
+[
+"SONDE-UNI-114",
+"REGUL-INO-114",
+"THERM-UNI-114"
+]
+],
+[
+"INT-IDF-2026-17818",
+"glaçons creux / pettis sur la machine a glace",
+[
+"ELECV-INO-100",
+"BRAS-INO-100",
+"REGUL-INO-100"
+]
+],
+[
+"INT-IDF-2026-17820",
+"alarme qui sonne sur la chambre froide +",
+[
+"SONDE-UNI-114",
+"REGUL-POL-114",
+"THERM-UNI-114"
+]
+],
+[
+"INT-IDF-2026-17826",
+"la cahmbre froide + chauffe, la marchandise va partir",
+[
+"COMP-FRI-100",
+"REGUL-FRI-100",
+"VEVAP-FRI-100"
+]
+],
+[
+"INT-IDF-2026-17828",
+"le lave-vaisselle fuit",
+[
+"JOINT-UNI-100",
+"ELECV-INO-100",
+"POMPE-INO-100"
+]
+],
+[
+"INT-IDF-2026-17830",
+"la machine a glaçons ne produit plus rien",
+[
+"ELECV-POL-100",
+"COMP-POL-100",
+"REGUL-POL-100"
+]
+],
+[
+"INT-IDF-2026-17845",
+"glaçons creux / petits sur la machine a glace",
+[
+"ELECV-GLA-100",
+"REGUL-GLA-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17848",
+"LE VENTILATEUR DE LE FRIGO GRINCE",
+[
+"VEVAP-GLA-100",
+"VCOND-GLA-100",
+"MOTEX-GLA-100"
+]
+],
+[
+"INT-IDF-2026-17850",
+"le ventilateur de la CF neg grince",
+[
+"VEVAP-POL-107",
+"VEVAP-POL-100",
+"VEVAP-POL-114"
+]
+],
+[
+"INT-IDF-2026-17863",
+"FLAQUE DEVANT LE LAVE-VAISSELLE TOUS LES MATINS",
+[
+"POMPE-INO-100",
+"ELECV-INO-100",
+"JOINT-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17868",
+"flaque devant le lave vaisselle à capot tous les matins",
+[
+"JOINT-UNI-100",
+"POMPE-KAL-100",
+"ELECV-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17870",
+"la porte de la chambre froide + ferme mal",
+[
+"JOINT-UNI-114",
+"CHARN-UNI-114",
+"JOINT-UNI-121"
+]
+],
+[
+"INT-IDF-2026-17872",
+"plus de glaçons !! on a un événement ce soir",
+[
+"ELECV-INO-100",
+"REGUL-INO-100",
+"COMP-INO-100"
+]
+],
+[
+"INT-IDF-2026-17874",
+"flaque devant la plonge tou sles matins",
+[
+"ELECV-VUL-114",
+"POMPE-VUL-114",
+"JOINT-UNI-114"
+]
+],
+[
+"INT-IDF-2026-17880",
+"bruit tres fort sur le piano",
+[
+"MOTEX-KAL-100",
+"SURCH-KAL-100",
+"GENVA-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17883",
+"alarme qui sonne sur l'armoire positive",
+[
+"SONDE-UNI-100",
+"REGUL-KAL-100",
+"THERM-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17886",
+"l'extraction n'atteint plus la température, on est en plein service",
+[
+"SONDE-UNI-107",
+"REGUL-VUL-107",
+"MOTEX-VUL-107"
+]
+],
+[
+"INT-IDF-2026-17893",
+"la machine a glace fait de l'eau au lieu de glaçons",
+[
+"DETEN-KAL-100",
+"FLUID-UNI-100",
+"COMP-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17897",
+"alarme haute temperature sur le tour réfrigéré , pouvez vous passer",
+[
+"SONDE-UNI-100",
+"REGUL-KAL-100",
+"COMP-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17926",
+"glaçons creux / petits sur la machine à glaçons",
+[
+"DETEN-POL-100",
+"ELECV-POL-100",
+"FLUID-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17935",
+"le groupe froid chauffe, la marchandise va partir",
+[
+"COMP-GLA-107",
+"COMP-GLA-114",
+"VCOND-GLA-107"
+]
+],
+[
+"INT-IDF-2026-17937",
+"la saladette : la porte ne tient plus",
+[
+"JOINT-UNI-100",
+"CHARN-UNI-100",
+"JOINT-UNI-107"
+]
+],
+[
+"INT-IDF-2026-17940",
+"plus rien sur la vitrine réfrigérée, écran éteint",
+[
+"REGUL-GLA-100",
+"CONTA-UNI-100",
+"THERM-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17942",
+"joint de porte arrache sur la table froide",
+[
+"JOINT-UNI-107",
+"JOINT-UNI-114",
+"JOINT-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17955",
+"le groupe sur le toit : la porte ne tient plus",
+[
+"JOINT-UNI-100",
+"CHARN-UNI-100",
+"JOINT-UNI-107"
+]
+],
+[
+"INT-IDF-2026-17958",
+"LA CELLULE DE REFROIDISSEMENT NE S'ALLUME PLUS, DISJONCTE",
+[
+"COMP-POL-100",
+"REGUL-POL-100",
+"CONTA-UNI-100"
+]
+],
+[
+"INT-IDF-2026-18939",
+"le piano fuit",
+[
+"ELECV-THE-100",
+"POMPE-THE-100",
+"GENVA-THE-100"
+]
+],
+[
+"INT-IDF-2026-17972",
+"fuite d'eau sous la plonge",
+[
+"POMPE-THE-100",
+"ELECV-THE-100",
+"JOINT-UNI-100"
+]
+],
+[
+"INT-IDF-2026-19289",
+"bruit tres fort sur le four mixte",
+[
+"VEVAP-THE-100",
+"MOTEX-THE-100",
+"VCOND-THE-100"
+]
+],
+[
+"INT-IDF-2026-18831",
+"la plonge ne chauffe plus",
+[
+"SURCH-INO-100",
+"REGUL-INO-100",
+"THERM-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17978",
+"le lave vaisselle à capot ne démarre plus",
+[
+"REGUL-INO-100",
+"CONTA-UNI-100",
+"THERM-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17982",
+"plus rien usr l'armoire positive, écran éteint",
+[
+"REGUL-FRI-100",
+"CONTA-UNI-100",
+"THERM-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17987",
+"le frigo claque au demarrage",
+[
+"CONTA-UNI-100",
+"CONDO-UNI-100",
+"COMP-INO-100"
+]
+],
+[
+"INT-IDF-2026-18010",
+"le four mixte fuit",
+[
+"JOINT-UNI-100",
+"ELECV-VUL-100",
+"POMPE-VUL-100"
+]
+],
+[
+"INT-IDF-2026-19258",
+"le venitlateur de la saladette grince",
+[
+"VEVAP-KAL-100",
+"VEVAP-KAL-107",
+"VEVAP-KAL-114"
+]
+],
+[
+"INT-IDF-2026-18014",
+"plus iren sur le groupe sur le toit, ecran eteint",
+[
+"REGUL-FRI-100",
+"CONTA-UNI-100",
+"COMP-FRI-100"
+]
+],
+[
+"INT-IDF-2026-18017",
+"glaçons creux / petits sur la machine à glaçons",
+[
+"ELECV-POL-100",
+"BRAS-POL-100",
+"REGUL-POL-100"
+]
+],
+[
+"INT-IDF-2026-19124",
+"plus de froid dans la vitrine, on a de la marchandise dedans",
+[
+"COMP-GLA-114",
+"REGUL-GLA-114",
+"SONDE-UNI-114"
+]
+],
+[
+"INT-IDF-2026-18021",
+"la temperature monte dans l'armoire froide",
+[
+"COMP-KAL-100",
+"SONDE-UNI-100",
+"FLUID-UNI-100"
+]
+],
+[
+"INT-IDF-2026-18035",
+"le la vitrine réfrigérée ne descend plus en dessous de 9 degrés",
+[
+"THERM-UNI-100",
+"REGUL-KAL-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-18721",
+"LE VENTILATEUR DE LA CF POSITIVE GRINCE",
+[
+"VEVAP-GLA-100",
+"VCOND-GLA-100",
+"VEVAP-GLA-107"
+]
+],
+[
+"INT-IDF-2026-18052",
+"le lave-vaisselle vibre énormément",
+[
+"BRAS-INO-100",
+"POMPE-INO-100",
+"MOTEX-INO-100"
+]
+],
+[
+"INT-IDF-2026-18056",
+"le gorupe froid : la porte ne tient plus",
+[
+"JOINT-UNI-100",
+"CHARN-UNI-100",
+"CHARN-UNI-107"
+]
+],
+[
+"INT-IDF-2026-18057",
+"plus rien sur le groupe froid, écran éteint",
+[
+"REGUL-POL-107",
+"CONTA-UNI-107",
+"COMP-POL-107"
+]
+],
+[
+"INT-IDF-2026-18060",
+"l'armoire froide ne démarre plus",
+[
+"COMP-GLA-100",
+"CONDO-UNI-100",
+"CONTA-UNI-100"
+]
+],
+[
+"INT-IDF-2026-18067",
+"le four reste froid",
+[
+"GENVA-INO-100",
+"REGUL-INO-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-18070",
+"la temperature monte dans la chambre froide",
+[
+"COMP-GLA-107",
+"REGUL-GLA-107",
+"SONDE-UNI-107"
+]
+],
+[
+"INT-IDF-2026-18073",
+"GLAÇONS CREUX / PETITS SUR LA MACHINE À GLAÇONS",
+[
+"ELECV-POL-100",
+"BRAS-POL-100",
+"REGUL-POL-100"
+]
+],
+[
+"INT-IDF-2026-18076",
+"la porte de la chambre froide + ferme mal",
+[
+"CHARN-UNI-100",
+"JOINT-UNI-100",
+"JOINT-UNI-107"
+]
+],
+[
+"INT-IDF-2026-18108",
+"la temperature monte dans la vitrine réfrigérée",
+[
+"COMP-POL-100",
+"REGUL-POL-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-18110",
+"bruit très fort sur l'extraction",
+[
+"MOTEX-KAL-100",
+"MOTEX-KAL-107",
+"MOTEX-KAL-114"
+]
+],
+[
+"INT-IDF-2026-18114",
+"plus rien sur le congélateur (chambre), écran éteint",
+[
+"REGUL-GLA-100",
+"REGUL-GLA-107",
+"CONTA-UNI-100"
+]
+],
+[
+"INT-IDF-2026-18117",
+"la porte de le groupe froid ferme mal",
+[
+"JOINT-UNI-100",
+"CHARN-UNI-100",
+"CHARN-UNI-107"
+]
+],
+[
+"INT-IDF-2026-18120",
+"l'armoire positive claque au démarrage",
+[
+"CONTA-UNI-100",
+"CONDO-UNI-100",
+"COMP-POL-100"
+]
+],
+[
+"INT-IDF-2026-18124",
+"fuite d'eau sous le frigo",
+[
+"POMPE-FRI-100",
+"POMPE-FRI-107",
+"RESIS-FRI-100"
+]
+],
+[
+"INT-IDF-2026-18126",
+"le congélateur (chambre) chauffe, la marchandise va partir",
+[
+"COMP-KAL-100",
+"VEVAP-KAL-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-18134",
+"la CF positive est a 12° depuis ce matin !!",
+[
+"COMP-KAL-100",
+"REGUL-KAL-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-18137",
+"alarme haute temperature sur la chambre froide négative , pouvez vous passer",
+[
+"COMP-KAL-100",
+"SONDE-UNI-100",
+"VEVAP-KAL-100"
+]
+],
+[
+"INT-IDF-2026-18144",
+"plus de froid dans le frigo, on a de la marchandise dedans",
+[
+"COMP-FRI-114",
+"FLUID-UNI-114",
+"THERM-UNI-114"
+]
+],
+[
+"INT-IDF-2026-18151",
+"fuite d'eau sous le groupe sur le toit",
+[
+"POMPE-FRI-100",
+"POMPE-FRI-107",
+"POMPE-FRI-114"
+]
+],
+[
+"INT-IDF-2026-18159",
+"bruit de ferraille sur la vitrine",
+[
+"VEVAP-KAL-114",
+"VEVAP-KAL-107",
+"CHARN-UNI-114"
+]
+],
+[
+"INT-IDF-2026-18161",
+"le lave-vaisselle ne chauffe plus",
+[
+"SURCH-VUL-100",
+"THERM-UNI-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-18165",
+"la machine a glace fait de l'eau au lieu de glaçons",
+[
+"REGUL-INO-100",
+"SONDE-UNI-100",
+"COMP-INO-100"
+]
+],
+[
+"INT-IDF-2026-18168",
+"la machine a glaçons ne produit plus rien",
+[
+"ELECV-KAL-100",
+"COMP-KAL-100",
+"REGUL-KAL-100"
+]
+],
+[
+"INT-IDF-2026-18172",
+"la machine a glace ne fait plus de glace",
+[
+"COMP-GLA-100",
+"ELECV-GLA-100",
+"REGUL-GLA-100"
+]
+],
+[
+"INT-IDF-2026-18174",
+"bruit très fort sur le lave-vaisselle",
+[
+"POMPE-VUL-100",
+"MOTEX-VUL-100",
+"BRAS-VUL-100"
+]
+],
+[
+"INT-IDF-2026-18175",
+"le groupe froid givre de partout, on a dégivré à la main 2 fois",
+[
+"RESIS-KAL-114",
+"REGUL-KAL-114",
+"SONDE-UNI-114"
+]
+],
+[
+"INT-IDF-2026-18179",
+"la CF positive ne démarre plus",
+[
+"COMP-INO-100",
+"CONTA-UNI-100",
+"REGUL-INO-100"
+]
+],
+[
+"INT-IDF-2026-18181",
+"le four ne chauffe plus",
+[
+"GENVA-THE-100",
+"THERM-UNI-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-18185",
+"la cellule est à 7-8 au lieu de 3",
+[
+"COMP-POL-114",
+"VEVAP-POL-114",
+"VCOND-POL-114"
+]
+],
+[
+"INT-IDF-2026-18188",
+"l'armoire positive ne demarre plus",
+[
+"COMP-GLA-100",
+"CONDO-UNI-100",
+"REGUL-GLA-100"
+]
+],
+[
+"INT-IDF-2026-18193",
+"le frigo claque au démarrage",
+[
+"CONTA-UNI-114",
+"CONDO-UNI-114",
+"COMP-FRI-114"
+]
+],
+[
+"INT-IDF-2026-18201",
+"le four reste froid",
+[
+"GENVA-VUL-100",
+"SURCH-VUL-100",
+"REGUL-VUL-100"
+]
+],
+[
+"INT-IDF-2026-18208",
+"plus de glaçons !! on a un événement ce soir",
+[
+"ELECV-GLA-100",
+"REGUL-GLA-100",
+"COMP-GLA-100"
+]
+],
+[
+"INT-IDF-2026-18220",
+"plus de froid dans la CFp ositive, on a de la marchandise dedans",
+[
+"COMP-INO-107",
+"COMP-INO-114",
+"REGUL-INO-107"
+]
+],
+[
+"INT-IDF-2026-18222",
+"le lave-vaisselle ne demarre plus",
+[
+"REGUL-VUL-114",
+"CONTA-UNI-114",
+"ELECV-VUL-114"
+]
+],
+[
+"INT-IDF-2026-18223",
+"plus rien sur le four mixte, écran éteint",
+[
+"REGUL-INO-100",
+"REGUL-INO-107",
+"REGUL-INO-114"
+]
+],
+[
+"INT-IDF-2026-18937",
+"PLUS RIEN SUR LA PLONGE, ÉCRAN ÉTEINT",
+[
+"REGUL-THE-100",
+"CONTA-UNI-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-18239",
+"fuite d'eau sous l'armoire froide",
+[
+"POMPE-FRI-100",
+"POMPE-FRI-107",
+"POMPE-FRI-114"
+]
+],
+[
+"INT-IDF-2026-19228",
+"le groupe sur le toit : la porte ne tient plus",
+[
+"JOINT-UNI-100",
+"CHARN-UNI-100",
+"CHARN-UNI-107"
+]
+],
+[
+"INT-IDF-2026-18251",
+"plus rien sur le congélateur (chambre), écran éteint",
+[
+"REGUL-KAL-100",
+"CONTA-UNI-100",
+"COMP-KAL-100"
+]
+],
+[
+"INT-IDF-2026-18252",
+"l'armoire positive affiche HI depuis cette nuit",
+[
+"REGUL-KAL-100",
+"COMP-KAL-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-18757",
+"LA CELLULE NE S'ALLUME PLUS, DISJONCTE",
+[
+"COMP-FRI-100",
+"CONDO-UNI-100",
+"CONTA-UNI-100"
+]
+],
+[
+"INT-IDF-2026-18266",
+"le four ne vidange plus",
+[
+"POMPE-KAL-100",
+"POMPE-KAL-107",
+"ELECV-KAL-100"
+]
+],
+[
+"INT-IDF-2026-18281",
+"le four reste froid",
+[
+"GENVA-VUL-100",
+"REGUL-VUL-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-18284",
+"la machine à glaçons fait de l'eau au lieu de glaçons",
+[
+"SONDE-UNI-100",
+"REGUL-INO-100",
+"COMP-INO-100"
+]
+],
+[
+"INT-IDF-2026-18291",
+"glaçons creux / petits sur l amachine à glaçons",
+[
+"ELECV-GLA-100",
+"SONDE-UNI-100",
+"REGUL-GLA-100"
+]
+],
+[
+"INT-IDF-2026-18293",
+"LA CHAMBRE FROIDE NEGATIVE NE REFROIDIT PLUS DU TOUT",
+[
+"COMP-INO-100",
+"FLUID-UNI-100",
+"REGUL-INO-100"
+]
+],
+[
+"INT-IDF-2026-18295",
+"glaçons creux / petits sur la machine a glace",
+[
+"SONDE-UNI-100",
+"REGUL-GLA-100",
+"VEVAP-GLA-100"
+]
+],
+[
+"INT-IDF-2026-18296",
+"plus rien sur la plonge, écran éteint",
+[
+"REGUL-VUL-100",
+"REGUL-VUL-107",
+"REGUL-VUL-114"
+]
+],
+[
+"INT-IDF-2026-19288",
+"bruit tres fort sur le four",
+[
+"MOTEX-THE-100",
+"GENVA-THE-100",
+"VEVAP-THE-100"
+]
+],
+[
+"LY26-5255",
+"l'armoire froide claque au demarrage",
+[
+"CONDO-UNI-100",
+"CONTA-UNI-100",
+"COMP-INO-100"
+]
+],
+[
+"LY26-5299",
+"la machine à glaçons ne produit plus rien",
+[
+"ELECV-FRI-100",
+"REGUL-FRI-100",
+"COMP-FRI-100"
+]
+],
+[
+"LY26-5959",
+"glace sur le ventilo de la chambre froide",
+[
+"RESIS-KAL-100",
+"VEVAP-KAL-100",
+"SONDE-UNI-100"
+]
+],
+[
+"LY26-5344",
+"le congélateur (chambre) fait un bruit bizarre",
+[
+"COMP-KAL-114",
+"VEVAP-KAL-114",
+"VCOND-KAL-114"
+]
+],
+[
+"LY26-5353",
+"la machine a glace ne fait plus de glace",
+[
+"COMP-POL-100",
+"ELECV-POL-100",
+"REGUL-POL-100"
+]
+],
+[
+"LY26-5363",
+"la CF neg ne s'allume plus, disjoncte",
+[
+"COMP-INO-114",
+"CONDO-UNI-114",
+"CONTA-UNI-114"
+]
+],
+[
+"LY26-5367",
+"la vitrine pâtisserie fait un bruit bizarre",
+[
+"COMP-INO-100",
+"VEVAP-INO-100",
+"VCOND-INO-100"
+]
+],
+[
+"LY26-5370",
+"plus rien sur la CF positiv,e écran éteint",
+[
+"REGUL-KAL-100",
+"CONTA-UNI-100",
+"THERM-UNI-100"
+]
+],
+[
+"LY26-5372",
+"LA TEMPERATURE MONTE DANS LA CELLULE",
+[
+"COMP-POL-114",
+"VEVAP-POL-114",
+"REGUL-POL-114"
+]
+],
+[
+"LY26-5392",
+"glaçons creux / petits sur la machine a glace",
+[
+"ELECV-POL-100",
+"SONDE-UNI-100",
+"REGUL-POL-100"
+]
+],
+[
+"LY26-5410",
+"glaçons creux / petits sur la machineà  glaçons",
+[
+"DETEN-POL-100",
+"FLUID-UNI-100",
+"ELECV-POL-100"
+]
+],
+[
+"LY26-5412",
+"la plonge reste froid",
+[
+"SURCH-KAL-100",
+"SURCH-KAL-107",
+"SURCH-KAL-114"
+]
+],
+[
+"LY26-5415",
+"le lave-vaisselle lave mal, verres sales",
+[
+"BRAS-THE-100",
+"ELECV-THE-100",
+"SURCH-THE-100"
+]
+],
+[
+"LY26-5809",
+"la cellule chauffe, la marchandise va partir",
+[
+"COMP-FRI-121",
+"VCOND-FRI-121",
+"REGUL-FRI-121"
+]
+],
+[
+"LY26-5449",
+"le lave vaisselle à capot n'atteint plus la température, on est en plein service",
+[
+"SURCH-KAL-100",
+"SONDE-UNI-100",
+"REGUL-KAL-100"
+]
+],
+[
+"LY26-5491",
+"glaçons creux / petits sur la machine a glace",
+[
+"ELECV-GLA-100",
+"SONDE-UNI-100",
+"REGUL-GLA-100"
+]
+],
+[
+"LY26-5535",
+"URGENCE LA CELLULE DE REFROIDISSEMENT PLUS DE FROID",
+[
+"COMP-INO-100",
+"COMP-INO-107",
+"COMP-INO-114"
+]
+],
+[
+"LY26-5539",
+"la machine à glaçons ne fait plus de glace",
+[
+"ELECV-KAL-100",
+"COMP-KAL-100",
+"REGUL-KAL-100"
+]
+],
+[
+"LY26-5545",
+"LA CHAMBRE FROIDE + AFFICHE HI DEPUIS CETTE NUIT",
+[
+"COMP-KAL-100",
+"REGUL-KAL-100",
+"SONDE-UNI-100"
+]
+],
+[
+"LY26-5559",
+"la machine à glaçons fait de l'eau au lieu de glaçons",
+[
+"SONDE-UNI-100",
+"REGUL-FRI-100",
+"COMP-FRI-100"
+]
+],
+[
+"LY26-5572",
+"le four mixte fuit",
+[
+"JOINT-UNI-100",
+"ELECV-KAL-100",
+"POMPE-KAL-100"
+]
+],
+[
+"LY26-5573",
+"le four vibre énormément",
+[
+"MOTEX-KAL-114",
+"MOTEX-KAL-121",
+"MOTEX-KAL-107"
+]
+],
+[
+"LY26-5575",
+"la vitrine pâtisserie ne refroidit plus du tout",
+[
+"COMP-KAL-100",
+"FLUID-UNI-100",
+"DETEN-KAL-100"
+]
+],
+[
+"LY26-5798",
+"le ventilateur de le groupe froid grince",
+[
+"VCOND-GLA-114",
+"VCOND-GLA-107",
+"VCOND-GLA-121"
+]
+],
+[
+"LY26-5600",
+"bruit tres fort sur le four mixte",
+[
+"MOTEX-THE-100",
+"VEVAP-THE-100",
+"COMP-THE-100"
+]
+],
+[
+"LY26-5613",
+"l'armoire froide givre de partout, on a dégivré à la main 2 fois",
+[
+"RESIS-KAL-100",
+"VEVAP-KAL-100",
+"REGUL-KAL-100"
+]
+],
+[
+"LY26-5622",
+"fuite d'eau sous le four mixte",
+[
+"POMPE-VUL-100",
+"ELECV-VUL-100",
+"GENVA-VUL-100"
+]
+],
+[
+"LY26-5623",
+"l'armoire positive fait un bruit bizarre",
+[
+"COMP-POL-107",
+"VEVAP-POL-107",
+"VCOND-POL-107"
+]
+],
+[
+"LY26-5633",
+"la vitrine pâtisserie ne s'allume plus, disjoncte",
+[
+"COMP-INO-114",
+"CONDO-UNI-114",
+"CONTA-UNI-114"
+]
+],
+[
+"LY26-5651",
+"plus de glaçons !! on a un événement ce soir",
+[
+"ELECV-INO-100",
+"COMP-INO-100",
+"REGUL-INO-100"
+]
+]
+],
+"history": [
+[
+"INT-IDF-2026-16792",
+"la vitrine pâtisserie ne refroidit plus du tout",
+[
+"FLUID-UNI-100",
+"COMP-KAL-100",
+"CONDO-UNI-100"
+]
+],
+[
+"INT-IDF-2026-16797",
+"le lave-vaisselle : l'eau reste au fond",
+[
+"ELECV-THE-100",
+"BRAS-THE-100",
+"POMPE-THE-100"
+]
+],
+[
+"INT-IDF-2026-16846",
+"glaçons creux / petits sur la machine à glaçons",
+[
+"ELECV-KAL-100",
+"POMPE-KAL-100",
+"ELECV-KAL-128"
+]
+],
+[
+"INT-IDF-2026-16934",
+"la machine a glace ne fait plus de glace",
+[
+"ELECV-GLA-100",
+"REGUL-GLA-100",
+"POMPE-GLA-100"
+]
+],
+[
+"INT-IDF-2026-16965",
+"le groupe sur le toit claque au démarrage",
+[
+"VCOND-INO-100",
+"COMP-INO-100",
+"CONTA-UNI-100"
+]
+],
+[
+"INT-IDF-2026-16985",
+"le groupe sur le toit givre de partout, on a dégivré à la main 2 fois",
+[
+"REGUL-FRI-135",
+"REGUL-FRI-100",
+"REGUL-FRI-114"
+]
+],
+[
+"INT-IDF-2026-16988",
+"la hotte fuit",
+[
+"POMPE-VUL-100",
+"MOTEX-VUL-100",
+"MOTEX-VUL-121"
+]
+],
+[
+"INT-IDF-2026-16995",
+"la machine a glace ne produit plus rien",
+[
+"POMPE-FRI-100",
+"ELECV-FRI-100",
+"POMPE-FRI-142"
+]
+],
+[
+"INT-IDF-2026-16999",
+"LA TEMPERATURE MONTE DANS LA SALADETTE",
+[
+"VEVAP-POL-100",
+"SONDE-UNI-100",
+"COMP-POL-100"
+]
+],
+[
+"INT-IDF-2026-17010",
+"glaçons creux / petits sur la machine à glaçons",
+[
+"ELECV-FRI-100",
+"POMPE-FRI-100",
+"ELECV-FRI-135"
+]
+],
+[
+"INT-IDF-2026-17015",
+"joint de porte arrache sur le groupe froid",
+[
+"COMP-FRI-100",
+"COMP-FRI-114",
+"JOINT-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17023",
+"l'evaporateur de le frigo est en bloc de glace",
+[
+"REGUL-INO-100",
+"SONDE-UNI-100",
+"RESIS-INO-100"
+]
+],
+[
+"INT-IDF-2026-17027",
+"la vitrine réfrigérée est à 12° depuis ce matin !!",
+[
+"FLUID-UNI-100",
+"VCOND-FRI-100",
+"REGUL-FRI-100"
+]
+],
+[
+"INT-IDF-2026-17042",
+"l'armoire froide fait un bruit bizarre",
+[
+"VCOND-GLA-100",
+"VEVAP-GLA-100",
+"COMP-GLA-100"
+]
+],
+[
+"INT-IDF-2026-17055",
+"la cellule de refroidissement ne s'allume plus, disjoncte",
+[
+"REGUL-KAL-100",
+"REGUL-KAL-114",
+"CONTA-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17077",
+"plus de froid dans l'armoire froide, on a de la marchandise dedans",
+[
+"FLUID-UNI-100",
+"CONDO-UNI-100",
+"CONDO-UNI-135"
+]
+],
+[
+"INT-IDF-2026-19232",
+"jointd e porte arraché sur le groupe sur le toit",
+[
+"COMP-POL-100",
+"COMP-POL-121",
+"COMP-POL-107"
+]
+],
+[
+"INT-IDF-2026-17108",
+"LE GROUPE FROID : LA PORTE NE TIENT LPUS",
+[
+"CHARN-UNI-100",
+"JOINT-UNI-100",
+"COMP-POL-100"
+]
+],
+[
+"INT-IDF-2026-19264",
+"la vitrine est a 12° depuis ce matin !!",
+[
+"FLUID-UNI-100",
+"COMP-GLA-100",
+"VCOND-GLA-100"
+]
+],
+[
+"INT-IDF-2026-17114",
+"glace sur le ventilo de la vitrine réfrigérée",
+[
+"REGUL-FRI-100",
+"SONDE-UNI-100",
+"SONDE-UNI-107"
+]
+],
+[
+"INT-IDF-2026-17119",
+"le la CF positive ne descend plus en dessous de 9 degrés",
+[
+"VCOND-FRI-100",
+"COMP-FRI-100",
+"VEVAP-FRI-100"
+]
+],
+[
+"INT-IDF-2026-17121",
+"LE FOUR LAVE MAL, VERRES SALES",
+[
+"ELECV-VUL-100",
+"ELECV-VUL-107",
+"ELECV-VUL-135"
+]
+],
+[
+"INT-IDF-2026-19105",
+"la hotte fuit",
+[
+"POMPE-THE-100",
+"MOTEX-THE-100",
+"ELECV-THE-100"
+]
+],
+[
+"INT-IDF-2026-17131",
+"la CF positive ne démarre plus",
+[
+"COMP-FRI-100",
+"REGUL-FRI-100",
+"COMP-FRI-107"
+]
+],
+[
+"INT-IDF-2026-17136",
+"le lave vaisselle a capot ne chauffe plus",
+[
+"SURCH-VUL-100",
+"SURCH-VUL-135",
+"CONTA-UNI-100"
+]
+],
+[
+"INT-IDF-2026-19269",
+"flaque devant la vitrine tous les matins",
+[
+"COMP-INO-100",
+"COMP-INO-114",
+"COMP-INO-121"
+]
+],
+[
+"INT-IDF-2026-17144",
+"le lave-vaisselle n'atteint plus la température, on est en plein service",
+[
+"SURCH-INO-100",
+"CONTA-UNI-100",
+"SURCH-INO-156"
+]
+],
+[
+"INT-IDF-2026-17146",
+"la chambre froide est à 12° depuis ce matin !!",
+[
+"COMP-KAL-100",
+"VCOND-KAL-100",
+"DETEN-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17162",
+"plus de glaçons !! on a un événement ce soir",
+[
+"POMPE-KAL-100",
+"REGUL-KAL-100",
+"ELECV-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17164",
+"bruit tres fort surl e lave vaisselle a capot",
+[
+"POMPE-KAL-100",
+"POMPE-KAL-114",
+"POMPE-KAL-107"
+]
+],
+[
+"INT-IDF-2026-17166",
+"GLAÇONS CREUX / PETITS SUR LA MACHINE À GLAÇONS",
+[
+"ELECV-INO-100",
+"POMPE-INO-100",
+"ELECV-INO-114"
+]
+],
+[
+"INT-IDF-2026-17174",
+"le lave-vaisselle n'atteint plus la temperature, on est en plein service",
+[
+"SURCH-VUL-100",
+"CONTA-UNI-100",
+"RESIS-VUL-100"
+]
+],
+[
+"INT-IDF-2026-17183",
+"la plonge fuit",
+[
+"ELECV-THE-100",
+"POMPE-THE-100",
+"ELECV-THE-114"
+]
+],
+[
+"INT-IDF-2026-17189",
+"la CF positive chauffe, la marchandise va partir",
+[
+"DETEN-POL-100",
+"COMP-POL-100",
+"FLUID-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17191",
+"glaçons creux / petits sur la machine à glaçons",
+[
+"ELECV-GLA-100",
+"POMPE-GLA-100",
+"ELECV-GLA-107"
+]
+],
+[
+"INT-IDF-2026-17193",
+"la plonge fuit",
+[
+"POMPE-KAL-100",
+"ELECV-KAL-100",
+"BRAS-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17200",
+"flaque devant le tour réfrigéré tous les matins",
+[
+"COMP-KAL-100",
+"DETEN-KAL-100",
+"FLUID-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17215",
+"flaque devant la cellule de refroidissement tous les matins",
+[
+"COMP-INO-100",
+"COMP-INO-121",
+"POMPE-INO-100"
+]
+],
+[
+"INT-IDF-2026-17218",
+"bruit de ferraille sur la chambre froide +",
+[
+"VCOND-FRI-100",
+"VCOND-FRI-121",
+"VEVAP-FRI-100"
+]
+],
+[
+"INT-IDF-2026-17221",
+"glaçons creux / petits sur la machine a glace",
+[
+"POMPE-POL-100",
+"ELECV-POL-100",
+"POMPE-POL-121"
+]
+],
+[
+"INT-IDF-2026-17229",
+"l'armoire froide givre de partout, on a dégivré à la main 2 fois",
+[
+"REGUL-INO-100",
+"SONDE-UNI-100",
+"RESIS-INO-100"
+]
+],
+[
+"INT-IDF-2026-17233",
+"plus de glaçons !! on a un événement ce soir",
+[
+"ELECV-INO-100",
+"REGUL-INO-100",
+"POMPE-INO-114"
+]
+],
+[
+"INT-IDF-2026-17236",
+"FLAQUE DEVANT LA PLONGE TOUS LES MATINS",
+[
+"POMPE-KAL-100",
+"ELECV-KAL-100",
+"POMPE-KAL-135"
+]
+],
+[
+"INT-IDF-2026-17238",
+"alarme qui sonne sur la cellule",
+[
+"SONDE-UNI-100",
+"REGUL-POL-100",
+"FLUID-UNI-100"
+]
+],
+[
+"INT-IDF-2026-19166",
+"l'évaporateur de la vitrine réfrigérée est en bloc de glace",
+[
+"SONDE-UNI-100",
+"REGUL-GLA-100",
+"VEVAP-GLA-100"
+]
+],
+[
+"INT-IDF-2026-17241",
+"le four mixte : l'eau reste au fond",
+[
+"ELECV-KAL-100",
+"ELECV-KAL-107",
+"ELECV-KAL-114"
+]
+],
+[
+"INT-IDF-2026-17249",
+"plus rien sur l'armoire positive, écran éteint",
+[
+"REGUL-INO-100",
+"CONDO-UNI-100",
+"REGUL-INO-114"
+]
+],
+[
+"INT-IDF-2026-17251",
+"FLAQUE DEVANT LES FEUX TOUS LES MATINS",
+[
+"CONTA-UNI-100",
+"CONTA-UNI-135",
+"CONTA-UNI-156"
+]
+],
+[
+"INT-IDF-2026-17260",
+"la chambre froide négative ne démarre plus",
+[
+"REGUL-GLA-114",
+"REGUL-GLA-100",
+"COMP-GLA-100"
+]
+],
+[
+"INT-IDF-2026-17282",
+"le lave-vaisselle : l'eau reste au fond",
+[
+"ELECV-THE-100",
+"BRAS-THE-100",
+"POMPE-THE-100"
+]
+],
+[
+"INT-IDF-2026-17296",
+"la saladette affiche HI depuis cette nuit",
+[
+"SONDE-UNI-100",
+"VEVAP-KAL-100",
+"FLUID-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17303",
+"la chambre froide négative givre de partout, on a dégivré à la main 2 fois",
+[
+"SONDE-UNI-100",
+"RESIS-POL-100",
+"REGUL-POL-100"
+]
+],
+[
+"INT-IDF-2026-17305",
+"PLUS RIEN SUR LA CELLULE DE REFROIDISSEMENT, ÉCRAN ÉTEINT",
+[
+"REGUL-GLA-100",
+"COMP-GLA-107",
+"COMP-GLA-100"
+]
+],
+[
+"INT-IDF-2026-17309",
+"la machine a glace fait de l'eau au lieu de glaçons",
+[
+"ELECV-GLA-100",
+"POMPE-GLA-100",
+"ELECV-GLA-107"
+]
+],
+[
+"INT-IDF-2026-17311",
+"le tour réfrigéré ne refrodiit plus du tout",
+[
+"FLUID-UNI-100",
+"FLUID-UNI-135",
+"COMP-GLA-100"
+]
+],
+[
+"INT-IDF-2026-17314",
+"la vitrine : la porte ne tient plus",
+[
+"COMP-GLA-100",
+"COMP-GLA-114",
+"COMP-GLA-128"
+]
+],
+[
+"INT-IDF-2026-17316",
+"alarme qui sonne sur la CF neg",
+[
+"VEVAP-POL-100",
+"REGUL-POL-100",
+"FLUID-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17328",
+"la plonge : l'eau reste au fond",
+[
+"POMPE-INO-100",
+"BRAS-INO-100",
+"ELECV-INO-114"
+]
+],
+[
+"INT-IDF-2026-17344",
+"LA MACHINE A GLACE NE FAIT PLUS DE GLACE",
+[
+"ELECV-FRI-100",
+"POMPE-FRI-100",
+"ELECV-FRI-107"
+]
+],
+[
+"INT-IDF-2026-18954",
+"glaçons creux / petits sur la machine à glaçons",
+[
+"ELECV-KAL-100",
+"POMPE-KAL-100",
+"ELECV-KAL-128"
+]
+],
+[
+"INT-IDF-2026-17348",
+"la CF neg est a 7-8 au lieu de 3",
+[
+"SONDE-UNI-100",
+"VEVAP-KAL-100",
+"VEVAP-KAL-107"
+]
+],
+[
+"INT-IDF-2026-17360",
+"la vitrine : la porte ne tient plus",
+[
+"COMP-INO-114",
+"COMP-INO-100",
+"COMP-INO-107"
+]
+],
+[
+"INT-IDF-2026-17364",
+"la machine a glace fait de l'eau au lieu de glaçons",
+[
+"POMPE-GLA-100",
+"ELECV-GLA-100",
+"ELECV-GLA-107"
+]
+],
+[
+"INT-IDF-2026-17377",
+"l'armoire froide ne s'allume plus, disjoncte",
+[
+"CONDO-UNI-100",
+"REGUL-KAL-100",
+"COMP-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17383",
+"le lave vaisselle à capot ne démarre plus",
+[
+"CONTA-UNI-100",
+"REGUL-INO-100",
+"CONTA-UNI-142"
+]
+],
+[
+"INT-IDF-2026-17390",
+"fuite d'eau sous le four",
+[
+"ELECV-THE-100",
+"JOINT-UNI-100",
+"ELECV-THE-121"
+]
+],
+[
+"INT-IDF-2026-17393",
+"plus rien sur la vitrine réfrigérée, écran éteint",
+[
+"REGUL-KAL-100",
+"CONDO-UNI-100",
+"COMP-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17398",
+"le congélateur (chambre) est à 12° depuis ce matin !!",
+[
+"VCOND-FRI-100",
+"VCOND-FRI-121",
+"COMP-FRI-100"
+]
+],
+[
+"INT-IDF-2026-18694",
+"la CF positive ne s'allume plus, disjoncte",
+[
+"REGUL-KAL-100",
+"COMP-KAL-100",
+"REGUL-KAL-114"
+]
+],
+[
+"INT-IDF-2026-17410",
+"le frigo fait un bruit bizarre",
+[
+"VCOND-GLA-100",
+"VEVAP-GLA-100",
+"COMP-GLA-100"
+]
+],
+[
+"INT-IDF-2026-19218",
+"plus rien sur la cellule de refroidissement, ecran eteint",
+[
+"REGUL-GLA-100",
+"COMP-GLA-100",
+"COMP-GLA-107"
+]
+],
+[
+"INT-IDF-2026-19218",
+"plus rien sur la cellule de refroidissement, ecran eteint",
+[
+"REGUL-GLA-100",
+"COMP-GLA-100",
+"COMP-GLA-107"
+]
+],
+[
+"INT-IDF-2026-17434",
+"le lave-vaisselle ne chauffe plus",
+[
+"SURCH-VUL-100",
+"CONTA-UNI-100",
+"SURCH-VUL-135"
+]
+],
+[
+"INT-IDF-2026-17437",
+"l'extraction : l'eau reste au fond",
+[
+"MOTEX-VUL-142",
+"MOTEX-VUL-135",
+"MOTEX-VUL-128"
+]
+],
+[
+"INT-IDF-2026-17442",
+"LE FOUR MIXTE VIBRE ÉNORMÉMENT",
+[
+"GENVA-VUL-100",
+"MOTEX-VUL-100",
+"CHARN-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17446",
+"le lave vaisselle a capot reste froid",
+[
+"SURCH-KAL-100",
+"CONTA-UNI-100",
+"SURCH-KAL-121"
+]
+],
+[
+"INT-IDF-2026-17451",
+"le lave vaisselle à capot vibre énormément",
+[
+"POMPE-VUL-100",
+"POMPE-VUL-121",
+"POMPE-VUL-128"
+]
+],
+[
+"INT-IDF-2026-17454",
+"la cellule de refroidissement ne demarre plus",
+[
+"REGUL-POL-100",
+"COMP-POL-114",
+"REGUL-POL-107"
+]
+],
+[
+"INT-IDF-2026-17466",
+"le lave-vaisselle lave mal, verres sales",
+[
+"POMPE-VUL-100",
+"BRAS-VUL-100",
+"ELECV-VUL-100"
+]
+],
+[
+"INT-IDF-2026-17484",
+"glaçons creux / petits sur la machine à glaçons",
+[
+"ELECV-POL-100",
+"POMPE-POL-100",
+"ELECV-POL-121"
+]
+],
+[
+"INT-IDF-2026-17486",
+"la machine a glace fait de l'eau au lieu de glaçons",
+[
+"ELECV-KAL-100",
+"POMPE-KAL-100",
+"ELECV-KAL-121"
+]
+],
+[
+"INT-IDF-2026-17491",
+"la plonge reste froid",
+[
+"SURCH-INO-100",
+"RESIS-INO-100",
+"CONTA-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17495",
+"plus rien sur le frigo, ecran eteint",
+[
+"REGUL-POL-100",
+"CONDO-UNI-100",
+"REGUL-POL-107"
+]
+],
+[
+"INT-IDF-2026-17497",
+"alarme qui sonne sur l aCF neg",
+[
+"SONDE-UNI-100",
+"REGUL-GLA-100",
+"FLUID-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17511",
+"le groupe froid ne démarre plus",
+[
+"CONTA-UNI-100",
+"REGUL-POL-100",
+"CONTA-UNI-163"
+]
+],
+[
+"INT-IDF-2026-17517",
+"urgence la CF positive plus de froid",
+[
+"VCOND-POL-100",
+"FLUID-UNI-100",
+"COMP-POL-100"
+]
+],
+[
+"INT-IDF-2026-17521",
+"le groupe froid ne démarre plus",
+[
+"CONTA-UNI-100",
+"REGUL-POL-100",
+"CONTA-UNI-163"
+]
+],
+[
+"INT-IDF-2026-17527",
+"la vitrine pâtisserie : la porte ne tient plus",
+[
+"COMP-KAL-100",
+"JOINT-UNI-100",
+"CHARN-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17534",
+"le ventilateur de la chambre froide grince",
+[
+"VEVAP-POL-100",
+"VCOND-POL-100",
+"VEVAP-POL-107"
+]
+],
+[
+"INT-IDF-2026-17546",
+"le lave-vaisselle ne démarre plus",
+[
+"REGUL-KAL-100",
+"CONTA-UNI-100",
+"REGUL-KAL-107"
+]
+],
+[
+"INT-IDF-2026-17556",
+"flaque devant la chamber froide tous les matins",
+[
+"FILTR-UNI-100",
+"RESIS-POL-100",
+"RESIS-POL-128"
+]
+],
+[
+"INT-IDF-2026-17573",
+"joint de porte arraché sur l'armoire froide",
+[
+"JOINT-UNI-100",
+"JOINT-UNI-121",
+"CHARN-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17576",
+"le four ne vidange plus",
+[
+"ELECV-VUL-100",
+"ELECV-VUL-128",
+"ELECV-VUL-135"
+]
+],
+[
+"INT-IDF-2026-17580",
+"la plonge n'atteint plus la température, on est en plein service",
+[
+"SURCH-VUL-100",
+"RESIS-VUL-107",
+"RESIS-VUL-100"
+]
+],
+[
+"INT-IDF-2026-17588",
+"bruit très fort sur le lave vaisselle à capot",
+[
+"POMPE-VUL-100",
+"POMPE-VUL-107",
+"POMPE-VUL-121"
+]
+],
+[
+"INT-IDF-2026-17590",
+"l'armoire positive ne refroidit plus du tout",
+[
+"VCOND-FRI-100",
+"FLUID-UNI-100",
+"COMP-FRI-100"
+]
+],
+[
+"INT-IDF-2026-17597",
+"LA CF POSITIVE : LA PORTE NE TIENT PLUS",
+[
+"CHARN-UNI-100",
+"JOINT-UNI-100",
+"CHARN-UNI-135"
+]
+],
+[
+"INT-IDF-2026-17601",
+"le l'armoire froide ne descend plus en dessous de 9 degrés",
+[
+"COMP-POL-100",
+"COMP-POL-107",
+"FLUID-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17610",
+"la machine à glaçons fait de l'eau au lieu de glaçons",
+[
+"ELECV-GLA-100",
+"POMPE-GLA-100",
+"ELECV-GLA-107"
+]
+],
+[
+"INT-IDF-2026-17617",
+"la chambre froide + est à 12° depuis ce matin !!",
+[
+"COMP-POL-100",
+"VCOND-POL-100",
+"FLUID-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17619",
+"LA MACHINE À GLAÇONS NE FAIT PLUS DE GLACE",
+[
+"ELECV-KAL-100",
+"POMPE-KAL-100",
+"REGUL-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17624",
+"PLUS RIEN SUR LA CF NEG, ÉCRAN ÉTEINT",
+[
+"REGUL-FRI-100",
+"REGUL-FRI-135",
+"REGUL-FRI-114"
+]
+],
+[
+"INT-IDF-2026-17634",
+"le frigo : la porte ne tient plus",
+[
+"JOINT-UNI-100",
+"CHARN-UNI-100",
+"JOINT-UNI-135"
+]
+],
+[
+"INT-IDF-2026-17645",
+"LA MACHINE A GLACE NE PRODUIT PLUS RIEN",
+[
+"ELECV-INO-100",
+"POMPE-INO-100",
+"REGUL-INO-100"
+]
+],
+[
+"INT-IDF-2026-17664",
+"PLUS RIEN SUR LE LAVE VAISSELLE À CAPOT, ÉCRAN ÉTEINT",
+[
+"REGUL-VUL-100",
+"CONTA-UNI-100",
+"REGUL-VUL-107"
+]
+],
+[
+"INT-IDF-2026-17688",
+"la CF positive fait un bruit bizarre",
+[
+"VCOND-POL-100",
+"VEVAP-POL-100",
+"COMP-POL-100"
+]
+],
+[
+"INT-IDF-2026-17691",
+"le tour refrigere ne demarre plus",
+[
+"CONDO-UNI-100",
+"CONDO-UNI-114",
+"COMP-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17700",
+"alarme qui sonne sur le congélateur (chambre)",
+[
+"VEVAP-KAL-100",
+"SONDE-UNI-100",
+"REGUL-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17705",
+"la cellule de refroidissement ne démarre plus",
+[
+"REGUL-POL-100",
+"COMP-POL-114",
+"REGUL-POL-107"
+]
+],
+[
+"INT-IDF-2026-17742",
+"flaque devant la hotte tous les matins",
+[
+"MOTEX-INO-114",
+"MOTEX-INO-100",
+"POMPE-INO-100"
+]
+],
+[
+"INT-IDF-2026-17745",
+"la machine a glaçons fait de l'eau au lieu de glaçons",
+[
+"ELECV-KAL-100",
+"POMPE-KAL-100",
+"ELECV-KAL-121"
+]
+],
+[
+"INT-IDF-2026-17747",
+"GLAÇONS CREUX / PETITS SUR LA MACHINE À GLAÇONS",
+[
+"ELECV-GLA-100",
+"POMPE-GLA-100",
+"ELECV-GLA-107"
+]
+],
+[
+"INT-IDF-2026-17749",
+"machine a glacon en panne",
+[
+"ELECV-POL-100",
+"POMPE-POL-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17752",
+"glaçons creux / petits sur la machine à glaçons",
+[
+"ELECV-GLA-100",
+"POMPE-GLA-100",
+"ELECV-GLA-107"
+]
+],
+[
+"INT-IDF-2026-17754",
+"alarme qui sonen sur la saladette",
+[
+"VEVAP-GLA-100",
+"SONDE-UNI-100",
+"FLUID-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17762",
+"plus rien sur la cellule de refroidissement, écran éteint",
+[
+"REGUL-KAL-100",
+"COMP-KAL-100",
+"REGUL-KAL-114"
+]
+],
+[
+"INT-IDF-2026-17765",
+"plus de glaçons !! on a un événement ce soir",
+[
+"ELECV-FRI-100",
+"POMPE-FRI-100",
+"REGUL-FRI-100"
+]
+],
+[
+"INT-IDF-2026-17791",
+"le four ne chauffe plus",
+[
+"GENVA-VUL-100",
+"CONTA-UNI-100",
+"GENVA-VUL-107"
+]
+],
+[
+"INT-IDF-2026-17797",
+"fuite d'eau sous la table froide",
+[
+"COMP-INO-100",
+"POMPE-INO-100",
+"COMP-INO-114"
+]
+],
+[
+"INT-IDF-2026-19185",
+"la saladette est à 7-8 au lieu de 3",
+[
+"VEVAP-INO-121",
+"COMP-INO-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17818",
+"glaçons creux / pettis sur la machine a glace",
+[
+"ELECV-INO-100",
+"POMPE-INO-100",
+"ELECV-INO-114"
+]
+],
+[
+"INT-IDF-2026-17820",
+"alarme qui sonne sur la chambre froide +",
+[
+"VEVAP-POL-100",
+"REGUL-POL-100",
+"SONDE-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17826",
+"la cahmbre froide + chauffe, la marchandise va partir",
+[
+"VCOND-FRI-100",
+"DETEN-FRI-135",
+"COMP-FRI-100"
+]
+],
+[
+"INT-IDF-2026-17828",
+"le lave-vaisselle fuit",
+[
+"ELECV-INO-100",
+"ELECV-INO-114",
+"POMPE-INO-100"
+]
+],
+[
+"INT-IDF-2026-17830",
+"la machine a glaçons ne produit plus rien",
+[
+"ELECV-POL-100",
+"POMPE-POL-100",
+"SONDE-UNI-114"
+]
+],
+[
+"INT-IDF-2026-17845",
+"glaçons creux / petits sur la machine a glace",
+[
+"ELECV-GLA-100",
+"POMPE-GLA-100",
+"ELECV-GLA-107"
+]
+],
+[
+"INT-IDF-2026-17848",
+"LE VENTILATEUR DE LE FRIGO GRINCE",
+[
+"VCOND-GLA-100",
+"VCOND-GLA-114",
+"VEVAP-GLA-100"
+]
+],
+[
+"INT-IDF-2026-17850",
+"le ventilateur de la CF neg grince",
+[
+"VCOND-POL-107",
+"VCOND-POL-100",
+"VEVAP-POL-100"
+]
+],
+[
+"INT-IDF-2026-17863",
+"FLAQUE DEVANT LE LAVE-VAISSELLE TOUS LES MATINS",
+[
+"POMPE-INO-100",
+"POMPE-INO-107",
+"ELECV-INO-107"
+]
+],
+[
+"INT-IDF-2026-17868",
+"flaque devant le lave vaisselle à capot tous les matins",
+[
+"POMPE-KAL-100",
+"ELECV-KAL-100",
+"POMPE-KAL-121"
+]
+],
+[
+"INT-IDF-2026-17870",
+"la porte de la chambre froide + ferme mal",
+[
+"JOINT-UNI-100",
+"CHARN-UNI-100",
+"CHARN-UNI-121"
+]
+],
+[
+"INT-IDF-2026-17872",
+"plus de glaçons !! on a un événement ce soir",
+[
+"ELECV-INO-100",
+"SONDE-UNI-100",
+"POMPE-INO-114"
+]
+],
+[
+"INT-IDF-2026-17874",
+"flaque devant la plonge tou sles matins",
+[
+"POMPE-VUL-100",
+"ELECV-VUL-100",
+"POMPE-VUL-114"
+]
+],
+[
+"INT-IDF-2026-17880",
+"bruit tres fort sur le piano",
+[
+"CONTA-UNI-100",
+"CONTA-UNI-128",
+"CONTA-UNI-121"
+]
+],
+[
+"INT-IDF-2026-17883",
+"alarme qui sonne sur l'armoire positive",
+[
+"SONDE-UNI-121",
+"SONDE-UNI-100",
+"REGUL-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17886",
+"l'extraction n'atteint plus la température, on est en plein service",
+[
+"CONTA-UNI-100",
+"CONTA-UNI-149",
+"CONTA-UNI-163"
+]
+],
+[
+"INT-IDF-2026-17893",
+"la machine a glace fait de l'eau au lieu de glaçons",
+[
+"ELECV-KAL-100",
+"POMPE-KAL-100",
+"ELECV-KAL-121"
+]
+],
+[
+"INT-IDF-2026-17897",
+"alarme haute temperature sur le tour réfrigéré , pouvez vous passer",
+[
+"SONDE-UNI-100",
+"FLUID-UNI-100",
+"VEVAP-KAL-100"
+]
+],
+[
+"INT-IDF-2026-17926",
+"glaçons creux / petits sur la machine à glaçons",
+[
+"ELECV-POL-100",
+"POMPE-POL-100",
+"ELECV-POL-121"
+]
+],
+[
+"INT-IDF-2026-17935",
+"le groupe froid chauffe, la marchandise va partir",
+[
+"VCOND-GLA-100",
+"FLUID-UNI-100",
+"REGUL-GLA-100"
+]
+],
+[
+"INT-IDF-2026-17937",
+"la saladette : la porte ne tient plus",
+[
+"JOINT-UNI-100",
+"JOINT-UNI-156",
+"JOINT-UNI-170"
+]
+],
+[
+"INT-IDF-2026-17940",
+"plus rien sur la vitrine réfrigérée, écran éteint",
+[
+"REGUL-GLA-100",
+"CONDO-UNI-100",
+"COMP-GLA-100"
+]
+],
+[
+"INT-IDF-2026-17942",
+"joint de porte arrache sur la table froide",
+[
+"JOINT-UNI-100",
+"JOINT-UNI-107",
+"JOINT-UNI-170"
+]
+],
+[
+"INT-IDF-2026-17955",
+"le groupe sur le toit : la porte ne tient plus",
+[
+"COMP-INO-100",
+"COMP-INO-121",
+"CHARN-UNI-100"
+]
+],
+[
+"INT-IDF-2026-17958",
+"LA CELLULE DE REFROIDISSEMENT NE S'ALLUME PLUS, DISJONCTE",
+[
+"REGUL-POL-100",
+"REGUL-POL-107",
+"COMP-POL-100"
+]
+],
+[
+"INT-IDF-2026-18939",
+"le piano fuit",
+[
+"CONTA-UNI-100",
+"CONTA-UNI-156",
+"CONTA-UNI-135"
+]
+],
+[
+"INT-IDF-2026-17972",
+"fuite d'eau sous la plonge",
+[
+"ELECV-THE-100",
+"POMPE-THE-100",
+"ELECV-THE-114"
+]
+],
+[
+"INT-IDF-2026-19289",
+"bruit tres fort sur le four mixte",
+[
+"GENVA-THE-100",
+"GENVA-THE-149",
+"MOTEX-THE-100"
+]
+],
+[
+"INT-IDF-2026-18831",
+"la plonge ne chauffe plus",
+[
+"SURCH-INO-100",
+"SURCH-INO-156",
+"RESIS-INO-121"
+]
+],
+[
+"INT-IDF-2026-17978",
+"le lave vaisselle à capot ne démarre plus",
+[
+"CONTA-UNI-100",
+"REGUL-INO-100",
+"CONTA-UNI-142"
+]
+],
+[
+"INT-IDF-2026-17982",
+"plus rien usr l'armoire positive, écran éteint",
+[
+"REGUL-FRI-100",
+"CONDO-UNI-100",
+"REGUL-FRI-114"
+]
+],
+[
+"INT-IDF-2026-17987",
+"le frigo claque au demarrage",
+[
+"VEVAP-INO-100",
+"VCOND-INO-100",
+"REGUL-INO-100"
+]
+],
+[
+"INT-IDF-2026-18010",
+"le four mixte fuit",
+[
+"ELECV-VUL-100",
+"JOINT-UNI-100",
+"ELECV-VUL-142"
+]
+],
+[
+"INT-IDF-2026-19258",
+"le venitlateur de la saladette grince",
+[
+"VEVAP-KAL-100",
+"VEVAP-KAL-114",
+"VCOND-KAL-100"
+]
+],
+[
+"INT-IDF-2026-18014",
+"plus iren sur le groupe sur le toit, ecran eteint",
+[
+"REGUL-FRI-100",
+"CONTA-UNI-100",
+"REGUL-FRI-128"
+]
+],
+[
+"INT-IDF-2026-18017",
+"glaçons creux / petits sur la machine à glaçons",
+[
+"ELECV-POL-100",
+"POMPE-POL-100",
+"ELECV-POL-114"
+]
+],
+[
+"INT-IDF-2026-19124",
+"plus de froid dans la vitrine, on a de la marchandise dedans",
+[
+"COMP-GLA-114",
+"CONDO-UNI-142",
+"FLUID-UNI-100"
+]
+],
+[
+"INT-IDF-2026-18021",
+"la temperature monte dans l'armoire froide",
+[
+"SONDE-UNI-100",
+"REGUL-KAL-100",
+"VEVAP-KAL-100"
+]
+],
+[
+"INT-IDF-2026-18035",
+"le la vitrine réfrigérée ne descend plus en dessous de 9 degrés",
+[
+"COMP-KAL-100",
+"VCOND-KAL-100",
+"FLUID-UNI-100"
+]
+],
+[
+"INT-IDF-2026-18721",
+"LE VENTILATEUR DE LA CF POSITIVE GRINCE",
+[
+"VEVAP-GLA-100",
+"VCOND-GLA-100",
+"COMP-GLA-100"
+]
+],
+[
+"INT-IDF-2026-18052",
+"le lave-vaisselle vibre énormément",
+[
+"POMPE-INO-100",
+"POMPE-INO-142",
+"POMPE-INO-135"
+]
+],
+[
+"INT-IDF-2026-18056",
+"le gorupe froid : la porte ne tient plus",
+[
+"COMP-GLA-100",
+"COMP-GLA-128",
+"COMP-GLA-121"
+]
+],
+[
+"INT-IDF-2026-18057",
+"plus rien sur le groupe froid, écran éteint",
+[
+"COMP-POL-114",
+"REGUL-POL-100",
+"COMP-POL-100"
+]
+],
+[
+"INT-IDF-2026-18060",
+"l'armoire froide ne démarre plus",
+[
+"REGUL-GLA-100",
+"COMP-GLA-114",
+"REGUL-GLA-121"
+]
+]
+]
+}
